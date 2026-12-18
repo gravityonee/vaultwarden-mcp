@@ -1,0 +1,22 @@
+services:
+  vaultwarden-mcp:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: vaultwarden-mcp:latest
+    container_name: vaultwarden-mcp
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "127.0.0.1:8080:8080"
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    deploy:
+      resources:
+        limits:
+          cpus: "0.50"
+          memory: 128M

@@ -1,0 +1,7 @@
+.git
+.env
+.agents
+graphify-out
+*.md
+!README.md
+bin/

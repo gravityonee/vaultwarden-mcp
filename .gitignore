@@ -1,0 +1,12 @@
+.env
+bin/
+*.exe
+*.test
+*.out
+
+# Local AI tooling & scan artifacts (not pushed to repo)
+.agents/
+AGENTS.md
+graphify-out/
+skills-lock.json
+sast/
